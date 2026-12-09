@@ -1,13 +1,13 @@
 [
   {
     "id": 1,
-    "title": "Veri tabanı şemasını hazırla",
-    "description": "Görev ve kullanıcı tablolarının tasarımı",
-    "status": "in-progress",
+    "title": "Backend proje yapısını kur",
+    "description": "Express, klasör yapısı ve temel middleware kurulumu",
+    "status": "completed",
     "priority": "high",
     "assignee": "musa",
-    "createdAt": "2026-12-01T09:00:00.000Z",
-    "updatedAt": "2026-12-01T09:00:00.000Z"
+    "createdAt": "2026-11-25T08:15:00.000Z",
+    "updatedAt": "2026-11-28T14:00:00.000Z"
   },
   {
     "id": 2,
@@ -18,5 +18,135 @@
     "assignee": "ayse",
     "createdAt": "2026-12-02T10:30:00.000Z",
     "updatedAt": "2026-12-02T10:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "API dokümanını yaz",
+    "description": "Endpoint açıklamalarını hazırla",
+    "status": "pending",
+    "priority": "high",
+    "assignee": "musa",
+    "createdAt": "2026-12-09T17:05:12.714Z",
+    "updatedAt": "2026-12-09T17:05:12.714Z"
+  },
+  {
+    "id": 4,
+    "title": "Veritabanı şemasını çıkar",
+    "description": "Backend için tablo ilişkilerini ve alanları belirle",
+    "status": "completed",
+    "priority": "high",
+    "assignee": "mehmet",
+    "createdAt": "2026-11-26T09:00:00.000Z",
+    "updatedAt": "2026-11-30T16:30:00.000Z"
+  },
+  {
+    "id": 5,
+    "title": "JWT kimlik doğrulama ekle",
+    "description": "Backend tarafında token üretimi ve doğrulama",
+    "status": "in-progress",
+    "priority": "high",
+    "assignee": "musa",
+    "createdAt": "2026-11-29T11:20:00.000Z",
+    "updatedAt": "2026-12-05T10:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "title": "Kullanıcı profil sayfası",
+    "description": "Profil bilgilerini gösteren ve düzenleyen ekran",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "ayse",
+    "createdAt": "2026-11-30T13:45:00.000Z",
+    "updatedAt": "2026-12-04T09:10:00.000Z"
+  },
+  {
+    "id": 7,
+    "title": "Birim testlerini yaz",
+    "description": "Controller fonksiyonları için test senaryoları",
+    "status": "pending",
+    "priority": "medium",
+    "assignee": "zeynep",
+    "createdAt": "2026-12-01T15:00:00.000Z",
+    "updatedAt": "2026-12-01T15:00:00.000Z"
+  },
+  {
+    "id": 8,
+    "title": "Hata loglarını iyileştir",
+    "description": "Logger middleware çıktısına hata seviyesi ekle",
+    "status": "pending",
+    "priority": "low",
+    "assignee": "mehmet",
+    "createdAt": "2026-12-03T08:30:00.000Z",
+    "updatedAt": "2026-12-03T08:30:00.000Z"
+  },
+  {
+    "id": 9,
+    "title": "Şifre sıfırlama e-postası",
+    "description": "Kullanıcıya şifre yenileme bağlantısı gönder",
+    "status": "pending",
+    "priority": "high",
+    "assignee": "zeynep",
+    "createdAt": "2026-12-04T12:00:00.000Z",
+    "updatedAt": "2026-12-04T12:00:00.000Z"
+  },
+  {
+    "id": 10,
+    "title": "İş akışı diyagramını çiz",
+    "description": "Görev durumlarının geçişlerini gösteren şema",
+    "status": "completed",
+    "priority": "low",
+    "assignee": "ayse",
+    "createdAt": "2026-11-27T10:00:00.000Z",
+    "updatedAt": "2026-11-29T17:45:00.000Z"
+  },
+  {
+    "id": 11,
+    "title": "Ödeme entegrasyonu araştırması",
+    "description": "Backend için uygun ödeme sağlayıcılarını karşılaştır",
+    "status": "in-progress",
+    "priority": "medium",
+    "assignee": "mehmet",
+    "createdAt": "2026-12-05T09:30:00.000Z",
+    "updatedAt": "2026-12-07T11:15:00.000Z"
+  },
+  {
+    "id": 12,
+    "title": "Mobil uyumlu arayüz",
+    "description": "Tüm sayfaların küçük ekranlarda düzgün görünmesi",
+    "status": "pending",
+    "priority": "medium",
+    "assignee": "ayse",
+    "createdAt": "2026-12-06T14:20:00.000Z",
+    "updatedAt": "2026-12-06T14:20:00.000Z"
+  },
+  {
+    "id": 13,
+    "title": "Docker imajı hazırla",
+    "description": "Uygulamayı konteyner içinde çalıştır",
+    "status": "pending",
+    "priority": "low",
+    "assignee": null,
+    "createdAt": "2026-12-07T16:00:00.000Z",
+    "updatedAt": "2026-12-07T16:00:00.000Z"
+  },
+  {
+    "id": 14,
+    "title": "Sürüm notlarını yayınla",
+    "description": "v1.0 değişiklik listesi",
+    "status": "completed",
+    "priority": "medium",
+    "assignee": "zeynep",
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-08T18:00:00.000Z"
+  },
+  {
+    "id": 15,
+    "title": "Çarşamba toplantısı notları",
+    "description": "Sprint değerlendirme toplantısı özeti",
+    "status": "completed",
+    "priority": "low",
+    "assignee": "musa",
+    "createdAt": "2026-12-08T07:45:00.000Z",
+    "updatedAt": "2026-12-09T08:00:00.000Z"
   }
 ]

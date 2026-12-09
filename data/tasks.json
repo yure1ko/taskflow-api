@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Veri tabanı şemasını hazırla",
+    "description": "Görev ve kullanıcı tablolarının tasarımı",
+    "status": "in-progress",
+    "priority": "high",
+    "assignee": "musa",
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Login sayfasını tasarla",
+    "description": "Kullanıcı giriş ekranının arayüzü",
+    "status": "pending",
+    "priority": "medium",
+    "assignee": "ayse",
+    "createdAt": "2026-12-02T10:30:00.000Z",
+    "updatedAt": "2026-12-02T10:30:00.000Z"
+  }
+]

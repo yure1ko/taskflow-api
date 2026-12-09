@@ -21,7 +21,7 @@ Node.js ile Backend Programlama Bitirme Projesi kapsamında hazırlanmıştır.
 
 1. Projeyi bilgisayarınıza indirin:
    ```bash
-   git clone https://github.com/KULLANICI_ADIN/taskflow-api.git
+   git clone https://github.com/yure1ko/taskflow-api
    cd taskflow-api
    ```
 2. Bağımlılıkları kurun:
